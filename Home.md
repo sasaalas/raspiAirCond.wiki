@@ -5,7 +5,7 @@ raspiAirCond is collection of software components which allows user to control s
 
 ## Use case 1: using MQTT connection
 Preconditions:
-* There is MQTT broker available (see wiki). In this example RabbitMQ with MQTT -plugin is running at 192.168.0.2/1883. MQTT -username and -password must be set in mqttHomeListener.py.
+* There is MQTT -broker available. In this example RabbitMQ with MQTT -plugin is running at 192.168.0.2/1883. MQTT -username and -password must be set in mqttHomeListener.py.
 * I2C is enabled. This can be done using Raspberry Pi Configuration -utility.
 
 ![](https://github.com/sasaalas/raspiAirCond/blob/master/design/Infrastructure.png)
