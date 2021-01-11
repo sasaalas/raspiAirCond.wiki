@@ -10,7 +10,7 @@ Preconditions:
 
 ![](https://github.com/sasaalas/raspiAirCond/blob/master/design/Infrastructure.png)
 
-Home assistant UI looks something like this:
+Home Assistant UI looks something like this:
 ![](https://github.com/sasaalas/raspiAirCond/blob/master/design/homeAssistant.png)
 
 Running mqttHomeListener 
