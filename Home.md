@@ -4,7 +4,6 @@ raspiAirCond is collection of software components which allows user to control s
 
 Servo attached to fan-speed knob. There is another slot waiting for servo to control thermostat:
 
-
 ### Connecting servo to Raspberry PI
 **TODO**: add description about servo interface and how to wire servos.
 ![](https://github.com/sasaalas/raspiAirCond/blob/master/design/raspiServoConnection.png)
