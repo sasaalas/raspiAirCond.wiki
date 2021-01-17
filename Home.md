@@ -2,6 +2,9 @@
 
 raspiAirCond is collection of software components which allows user to control servos via ethernet connection. In this project servo controls aircondition unit airflow speed by manually turning speed knob. Tested with Raspbian Stretch (Python 3.5.3) and with Raspbian Buster (Python 3.7.3)
 
+Servo attached to speed knob:
+![](https://github.com/sasaalas/raspiAirCond/blob/master/design/aircondUnitAndServo.png)
+
 
 ## Use case 1: using MQTT connection
 Preconditions:
