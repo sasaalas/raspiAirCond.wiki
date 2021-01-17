@@ -6,7 +6,7 @@ Servo attached to fan-speed knob. There is another slot waiting for servo to con
 ![](https://github.com/sasaalas/raspiAirCond/blob/master/design/aircondUnitAndServo.png)
 
 ### Connecting servo to Raspberry PI
-**TODO**: add description how-to connect servos
+**TODO**: add description about servo interface and how to wire servos.
 ![](https://github.com/sasaalas/raspiAirCond/blob/master/design/raspiServoConnection.png)
 
 ## Use case 1: using MQTT connection
